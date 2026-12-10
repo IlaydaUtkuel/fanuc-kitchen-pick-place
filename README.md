@@ -1,5 +1,13 @@
 ﻿# FANUC Robotic Pick and Place
 
+## Demonstration Video
+
+Watch the complete automated FANUC pick-and-place cycle,
+including grasping, lifting, linear transfer, placement,
+release and return to Home.
+
+[▶ Watch the demonstration video](media/demo.mp4)
+
 ## Project Overview
 
 A modular, collision-aware industrial robotic pick-and-place
